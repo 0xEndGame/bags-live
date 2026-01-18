@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bags Live - Live Streaming for Token Communities</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="bg-animation">
+        <div class="gradient-orb orb-1"></div>
+        <div class="gradient-orb orb-2"></div>
+        <div class="gradient-orb orb-3"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <div class="logo-icon">
+                    <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="40" height="40" rx="10" fill="url(#logo-gradient)"/>
+                        <path d="M12 14L20 10L28 14V26L20 30L12 26V14Z" stroke="white" stroke-width="2" fill="none"/>
+                        <circle cx="20" cy="20" r="4" fill="white"/>
+                        <defs>
+                            <linearGradient id="logo-gradient" x1="0" y1="0" x2="40" y2="40">
+                                <stop offset="0%" stop-color="#8B5CF6"/>
+                                <stop offset="100%" stop-color="#EC4899"/>
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                </div>
+                <span class="logo-text">Bags<span class="accent">Live</span></span>
+            </div>
+            <div class="nav-links">
+                <a href="#features" class="nav-link">Features</a>
+                <a href="#streams" class="nav-link">Browse</a>
+                <a href="#about" class="nav-link">About</a>
+            </div>
+            <div class="nav-actions">
+                <button class="btn btn-ghost">Connect Wallet</button>
+                <button class="btn btn-primary disabled">
+                    <span class="live-dot"></span>
+                    Go Live
+                </button>
+            </div>
+            <button class="mobile-menu-btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <!-- Launch Banner -->
+        <div class="launch-banner">
+            <div class="banner-content">
+                <span class="banner-icon">🚀</span>
+                <span class="banner-text">Launching Soon</span>
+                <span class="banner-divider">•</span>
+                <span class="banner-subtext">Be the first to stream for your favorite tokens</span>
+            </div>
+        </div>
+
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="badge-dot"></span>
+                    Powered by Bags.FM
+                </div>
+                <h1 class="hero-title">
+                    Live Streaming for
+                    <span class="gradient-text">Token Communities</span>
+                </h1>
+                <p class="hero-description">
+                    Stream, engage, and earn with your community. The first live streaming platform
+                    built specifically for tokens deployed on Bags.FM.
+                </p>
+                <div class="hero-actions">
+                    <button class="btn btn-large btn-primary">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"/>
+                        </svg>
+                        Join Waitlist
+                    </button>
+                    <button class="btn btn-large btn-secondary">
+                        Learn More
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+                        </svg>
+                    </button>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-value">10K+</span>
+                        <span class="stat-label">Early Signups</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat">
+                        <span class="stat-value">500+</span>
+                        <span class="stat-label">Token Communities</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat">
+                        <span class="stat-value">$2M+</span>
+                        <span class="stat-label">Creator Earnings</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="stream-preview">
+                    <div class="stream-header">
+                        <div class="stream-live-badge">
+                            <span class="live-indicator"></span>
+                            LIVE
+                        </div>
+                        <div class="stream-viewers">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z"/>
+                            </svg>
+                            12.4K
+                        </div>
+                    </div>
+                    <div class="stream-content">
+                        <div class="stream-animation">
+                            <div class="wave-bar"></div>
+                            <div class="wave-bar"></div>
+                            <div class="wave-bar"></div>
+                            <div class="wave-bar"></div>
+                            <div class="wave-bar"></div>
+                        </div>
+                    </div>
+                    <div class="stream-footer">
+                        <div class="streamer-info">
+                            <div class="streamer-avatar">
+                                <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=crypto" alt="Avatar">
+                            </div>
+                            <div class="streamer-details">
+                                <span class="streamer-name">CryptoWhale</span>
+                                <span class="stream-title">$BAGS Token Analysis 📈</span>
+                            </div>
+                        </div>
+                        <div class="token-badge">
+                            <span class="token-icon">💎</span>
+                            $BAGS
+                        </div>
+                    </div>
+                </div>
+                <div class="floating-cards">
+                    <div class="float-card card-1">
+                        <span class="card-icon">🎁</span>
+                        <span class="card-text">+500 $BAGS</span>
+                    </div>
+                    <div class="float-card card-2">
+                        <span class="card-icon">👑</span>
+                        <span class="card-text">Top Donator</span>
+                    </div>
+                    <div class="float-card card-3">
+                        <span class="card-icon">🔥</span>
+                        <span class="card-text">Trending</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-badge">Features</span>
+                <h2 class="section-title">Everything You Need to <span class="gradient-text">Go Live</span></h2>
+                <p class="section-description">
+                    Built from the ground up for token communities. Stream, engage, and grow together.
+                </p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">HD Live Streaming</h3>
+                    <p class="feature-description">Crystal clear 1080p streaming with ultra-low latency. Your community deserves the best quality.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon icon-purple">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Token Donations</h3>
+                    <p class="feature-description">Receive tips and donations in your community's native token. Direct wallet-to-wallet transfers.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon icon-pink">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Community Chat</h3>
+                    <p class="feature-description">Token-gated chat rooms. Only holders can participate, keeping your community engaged and exclusive.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon icon-cyan">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Analytics Dashboard</h3>
+                    <p class="feature-description">Track your growth with detailed analytics. Viewer count, engagement metrics, and earnings all in one place.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon icon-orange">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Instant Payouts</h3>
+                    <p class="feature-description">No waiting periods. Earnings go directly to your wallet in real-time as you receive them.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon icon-green">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Secure & Verified</h3>
+                    <p class="feature-description">Built on blockchain technology. All transactions are transparent, secure, and verifiable on-chain.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Live Streams Preview -->
+    <section class="streams" id="streams">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-badge">Browse</span>
+                <h2 class="section-title">Trending <span class="gradient-text">Live Streams</span></h2>
+                <p class="section-description">
+                    Discover the hottest streams from token communities across the ecosystem.
+                </p>
+            </div>
+            <div class="streams-grid">
+                <div class="stream-card">
+                    <div class="stream-thumbnail">
+                        <div class="thumbnail-placeholder gradient-1">
+                            <div class="play-overlay">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M8 5v14l11-7z"/>
+                                </svg>
+                            </div>
+                        </div>
+                        <div class="stream-badges">
+                            <span class="badge live">
+                                <span class="live-dot-small"></span>
+                                LIVE
+                            </span>
+                            <span class="badge viewers">👁 8.2K</span>
+                        </div>
+                    </div>
+                    <div class="stream-info">
+                        <div class="stream-avatar">
+                            <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=alice" alt="Avatar">
+                        </div>
+                        <div class="stream-meta">
+                            <h4 class="stream-name">Morning Trading Session</h4>
+                            <p class="stream-channel">AlphaTrader</p>
+                            <div class="stream-tags">
+                                <span class="tag">$PEPE</span>
+                                <span class="tag">Trading</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="stream-card">
+                    <div class="stream-thumbnail">
+                        <div class="thumbnail-placeholder gradient-2">
+                            <div class="play-overlay">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M8 5v14l11-7z"/>
+                                </svg>
+                            </div>
+                        </div>
+                        <div class="stream-badges">
+                            <span class="badge live">
+                                <span class="live-dot-small"></span>
+                                LIVE
+                            </span>
+                            <span class="badge viewers">👁 5.1K</span>
+                        </div>
+                    </div>
+                    <div class="stream-info">
+                        <div class="stream-avatar">
+                            <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=bob" alt="Avatar">
+                        </div>
+                        <div class="stream-meta">
+                            <h4 class="stream-name">NFT Art Creation 🎨</h4>
+                            <p class="stream-channel">CryptoArtist</p>
+                            <div class="stream-tags">
+                                <span class="tag">$ART</span>
+                                <span class="tag">Creative</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="stream-card">
+                    <div class="stream-thumbnail">
+                        <div class="thumbnail-placeholder gradient-3">
+                            <div class="play-overlay">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M8 5v14l11-7z"/>
+                                </svg>
+                            </div>
+                        </div>
+                        <div class="stream-badges">
+                            <span class="badge live">
+                                <span class="live-dot-small"></span>
+                                LIVE
+                            </span>
+                            <span class="badge viewers">👁 12.8K</span>
+                        </div>
+                    </div>
+                    <div class="stream-info">
+                        <div class="stream-avatar">
+                            <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=charlie" alt="Avatar">
+                        </div>
+                        <div class="stream-meta">
+                            <h4 class="stream-name">AMA with Dev Team</h4>
+                            <p class="stream-channel">BagsOfficial</p>
+                            <div class="stream-tags">
+                                <span class="tag">$BAGS</span>
+                                <span class="tag">AMA</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="stream-card">
+                    <div class="stream-thumbnail">
+                        <div class="thumbnail-placeholder gradient-4">
+                            <div class="play-overlay">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M8 5v14l11-7z"/>
+                                </svg>
+                            </div>
+                        </div>
+                        <div class="stream-badges">
+                            <span class="badge live">
+                                <span class="live-dot-small"></span>
+                                LIVE
+                            </span>
+                            <span class="badge viewers">👁 3.4K</span>
+                        </div>
+                    </div>
+                    <div class="stream-info">
+                        <div class="stream-avatar">
+                            <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=diana" alt="Avatar">
+                        </div>
+                        <div class="stream-meta">
+                            <h4 class="stream-name">DeFi Explained 📚</h4>
+                            <p class="stream-channel">DeFiGuru</p>
+                            <div class="stream-tags">
+                                <span class="tag">$EDU</span>
+                                <span class="tag">Education</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="streams-cta">
+                <button class="btn btn-large btn-secondary">
+                    View All Streams
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- About / How it Works -->
+    <section class="about" id="about">
+        <div class="section-container">
+            <div class="about-content">
+                <div class="about-text">
+                    <span class="section-badge">How It Works</span>
+                    <h2 class="section-title">Stream for Your <span class="gradient-text">Token Community</span></h2>
+                    <p class="about-description">
+                        Bags Live connects streamers with token communities on Bags.FM. Create content,
+                        engage your holders, and earn rewards - all powered by blockchain technology.
+                    </p>
+                    <div class="steps">
+                        <div class="step">
+                            <div class="step-number">1</div>
+                            <div class="step-content">
+                                <h4>Connect Your Wallet</h4>
+                                <p>Link your wallet to verify token holdings and start streaming.</p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">2</div>
+                            <div class="step-content">
+                                <h4>Choose Your Token</h4>
+                                <p>Select which Bags.FM token community you want to stream for.</p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">3</div>
+                            <div class="step-content">
+                                <h4>Go Live & Earn</h4>
+                                <p>Start streaming and receive donations directly in tokens.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-visual">
+                    <div class="phone-mockup">
+                        <div class="phone-screen">
+                            <div class="app-header">
+                                <span class="app-title">Bags Live</span>
+                                <span class="app-live">● LIVE</span>
+                            </div>
+                            <div class="app-stream"></div>
+                            <div class="app-chat">
+                                <div class="chat-message">
+                                    <span class="chat-user">🐋 whale.eth</span>
+                                    <span class="chat-text">Sent 1000 $BAGS 🎁</span>
+                                </div>
+                                <div class="chat-message">
+                                    <span class="chat-user">💎 diamond_hands</span>
+                                    <span class="chat-text">Great analysis! 🚀</span>
+                                </div>
+                                <div class="chat-message">
+                                    <span class="chat-user">🦍 ape.eth</span>
+                                    <span class="chat-text">LFG!</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="section-container">
+            <div class="cta-card">
+                <div class="cta-content">
+                    <h2 class="cta-title">Ready to Go Live?</h2>
+                    <p class="cta-description">
+                        Join thousands of creators already signed up for Bags Live.
+                        Be the first to stream when we launch.
+                    </p>
+                    <div class="cta-form">
+                        <input type="email" placeholder="Enter your email" class="email-input">
+                        <button class="btn btn-primary">
+                            Join Waitlist
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+                            </svg>
+                        </button>
+                    </div>
+                    <p class="cta-note">🚀 Launching Soon • No spam, ever.</p>
+                </div>
+                <div class="cta-decoration">
+                    <div class="decoration-circle"></div>
+                    <div class="decoration-circle"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-main">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <div class="logo-icon">
+                            <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <rect width="40" height="40" rx="10" fill="url(#logo-gradient-footer)"/>
+                                <path d="M12 14L20 10L28 14V26L20 30L12 26V14Z" stroke="white" stroke-width="2" fill="none"/>
+                                <circle cx="20" cy="20" r="4" fill="white"/>
+                                <defs>
+                                    <linearGradient id="logo-gradient-footer" x1="0" y1="0" x2="40" y2="40">
+                                        <stop offset="0%" stop-color="#8B5CF6"/>
+                                        <stop offset="100%" stop-color="#EC4899"/>
+                                    </linearGradient>
+                                </defs>
+                            </svg>
+                        </div>
+                        <span class="logo-text">Bags<span class="accent">Live</span></span>
+                    </div>
+                    <p class="footer-description">
+                        The premier live streaming platform for token communities on Bags.FM.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Twitter">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Discord">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Telegram">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Product</h4>
+                        <a href="#">Features</a>
+                        <a href="#">Pricing</a>
+                        <a href="#">Roadmap</a>
+                        <a href="#">Changelog</a>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Resources</h4>
+                        <a href="#">Documentation</a>
+                        <a href="#">API</a>
+                        <a href="#">Guides</a>
+                        <a href="#">Support</a>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Company</h4>
+                        <a href="#">About</a>
+                        <a href="#">Blog</a>
+                        <a href="#">Careers</a>
+                        <a href="#">Contact</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="copyright">© 2024 Bags Live. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Launching Soon Modal/Overlay -->
+    <div class="launch-modal" id="launchModal">
+        <div class="modal-content">
+            <div class="modal-icon">🚀</div>
+            <h3>Launching Soon!</h3>
+            <p>Bags Live is currently in development. Join our waitlist to be notified when we go live!</p>
+            <button class="btn btn-primary" onclick="closeModal()">Got it!</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
